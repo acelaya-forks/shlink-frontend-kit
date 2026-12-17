@@ -35,7 +35,7 @@
     "format": "oxfmt src test .storybook",
     "format:check": "node --run format -- --check",
     "types": "tsc",
-    "storybook": "storybook dev -p 3001",
+    "storybook": "storybook dev -p 3001 --host 0.0.0.0",
     "storybook:build": "storybook build"
   },
   "dependencies": {
